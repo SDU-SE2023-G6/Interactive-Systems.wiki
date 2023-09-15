@@ -59,3 +59,72 @@ Jack has just received his schedule for the next semester and wants to update hi
 ## Walk End and Reviews (Emily and Jack) - Rating the Experience
 
 After the walk, Emily receives a notification that Jack has marked it as completed, and get Bella back. She opens the app, relieved that Bella got her exercise, and now wants to rate Jack’s service. She goes to the 'Ratings and Reviews' section and gives Jack a 5-star rating with a comment praising his attentiveness to Bella’s special needs. Jack receives a notification of the review and feels gratified, knowing his efforts were recognized. Both parties feel a sense of closure to that specific transaction and are likely to engage in future walks.
+
+#BDD
+
+### Feature: Scheduling a Walk
+
+#### Scenario: Successful Walk Scheduling by Emily
+- Given Emily is logged into the WalkPaw app
+- And on the "Find a Walker" page
+- When she filters walkers by rating
+- And selects a walker who is available tomorrow
+- And schedules a 30-minute walk
+- Then she should receive a confirmation notification
+- And feel relieved
+
+#### Scenario: No Suitable Walker Found by Emily
+- Given Emily is logged into the WalkPaw app
+- And on the "Find a Walker" page
+- When she filters walkers by rating
+- And finds no suitable walkers
+- Then she should feel disappointed
+- And contemplate other options
+
+### Feature: Accepting a Walk
+
+#### Scenario: Jack Accepts a Walk Successfully
+- Given Jack receives a walk request notification
+- And checks the walk details
+- When he finds the walk fits his schedule
+- And clicks 'Accept'
+- Then he should feel financially relieved
+
+#### Scenario: Jack Declines Walk Due to Timing Conflict
+- Given Jack receives a walk request notification
+- And checks the walk details
+- When he finds the walk conflicts with his lecture
+- And clicks 'Decline'
+- Then he should feel disappointed yet relieved
+
+### Feature: In-app Messaging
+
+#### Scenario: Emily and Jack Clarify Special Requests
+- Given Emily and Jack have a scheduled walk
+- And are using WalkPaw's messaging feature
+- When Emily sends a message about Bella's limping
+- And Jack replies assuring a light walk
+- Then both should feel satisfied
+
+### Feature: Profile Customization
+
+#### Scenario: Emily Adds Details to Dog’s Profile
+- Given Emily is on 'Dog Profile Management' page
+- When she adds Bella's breed and allergic reactions
+- And uploads a picture
+- Then she should feel content
+
+#### Scenario: Jack Updates His Availability
+- Given Jack is on 'Walker Profile Management' page
+- When he updates his available timeslots
+- Then he should feel in control
+
+### Feature: Walk End and Reviews
+
+#### Scenario: Rating the Experience by Emily and Jack
+- Given the walk is marked as completed
+- And Emily and Jack are on 'Ratings and Reviews' page
+- When Emily rates Jack with 5 stars
+- And adds a positive comment
+- And Jack receives the review notification
+- Then both should feel a sense of closure
