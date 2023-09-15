@@ -58,9 +58,9 @@ Jack has just received his schedule for the next semester and wants to update hi
 
 ## Walk End and Reviews (Emily and Jack) - Rating the Experience
 
-After the walk, Emily receives a notification that Jack has marked it as completed, and get Bella back. She opens the app, relieved that Bella got her exercise, and now wants to rate Jack’s service. She goes to the 'Ratings and Reviews' section and gives Jack a 5-star rating with a comment praising his attentiveness to Bella’s special needs. Jack receives a notification of the review and feels gratified, knowing his efforts were recognized. Both parties feel a sense of closure to that specific transaction and are likely to engage in future walks.
+After the walk, Emily receives a notification that Jack has marked it as completed. She opens the app, relieved that Bella got her exercise, and now wants to rate Jack’s service. She goes to the 'Ratings and Reviews' section and gives Jack a 5-star rating with a comment praising his punctuality. Jack receives a notification of the review and feels gratified, knowing his efforts were recognized. Both parties feel a sense of closure to that specific transaction and are likely to engage in future walks.
 
-#BDD
+# BDD
 
 ### Feature: Scheduling a Walk
 
