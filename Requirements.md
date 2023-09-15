@@ -1,19 +1,19 @@
 # Personas
 **Persona 1: Dog Owner - Emily**
-Age: 28
-Occupation: Marketing Executive
-Dog: Golden Retriever named Bella
-Needs: Regular exercise for Bella during workdays
-Pain Points: Limited time due to work, reliability of walker
-Tech-Savvy: Yes
+* Age: 28
+* Occupation: Marketing Executive
+* Dog: Golden Retriever named Bella
+* Needs: Regular exercise for Bella during workdays
+* Pain Points: Limited time due to work, reliability of walker
+* Tech-Savvy: Yes
 
 **Persona 2: Dog Walker - Jack**
-Age: 22
-Occupation: Part-time Student
-No Pets
-Needs: Flexible part-time income
-Pain Points: Finding consistent gigs, safety
-Tech-Savvy: Moderate
+* Age: 22
+* Occupation: Part-time Student
+* No Pets
+* Needs: Flexible part-time income
+* Pain Points: Finding consistent gigs, safety
+* Tech-Savvy: Moderate
 
 # User Stories
 ## Emily's User Stories
