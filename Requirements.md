@@ -17,16 +17,16 @@ Tech-Savvy: Moderate
 
 # User Stories
 ## Emily's User Stories
-As Emily, I want to easily book a dog walk to ensure Bella gets exercise while I'm at work.
-As Emily, I want to track Bella's walk in real-time for her safety.
-As Emily, I want to review the walker to inform other owners about service quality.
-As Emily, I want to view walker ratings to choose the best walker for Bella.
+* As Emily, I want to easily book a dog walk to ensure Bella gets exercise while I'm at work.
+* As Emily, I want to track Bella's walk in real-time for her safety.
+* As Emily, I want to review the walker to inform other owners about service quality.
+* As Emily, I want to view walker ratings to choose the best walker for Bella.
 
 ## Jack's User Stories
-As Jack, I want to update my availability to get jobs that fit my schedule.
-As Jack, I want to accept or decline walks to control my workload.
-As Jack, I want a messaging feature to clarify any special requests with owners.
-As Jack, I want to be notified of new walk requests to promptly respond.
+* As Jack, I want to update my availability to get jobs that fit my schedule.
+* As Jack, I want to accept or decline walks to control my workload.
+* As Jack, I want a messaging feature to clarify any special requests with owners.
+* As Jack, I want to be notified of new walk requests to promptly respond.
 
 # Scenarios
 
